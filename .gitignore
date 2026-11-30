@@ -1,32 +1,36 @@
-#Python
-
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 
-#Distribuição e Build (PyInstaller / Auto-Py-To-Exe)
-
+# Distribuição e Build (PyInstaller / Auto-Py-To-Exe)
 build/
 dist/
 *.spec
 
-#Ambientes virtuais
+# Binários externos pesados (FFmpeg)
+ffmpeg.exe
+ffprobe.exe
+ffmpeg
+ffprobe
 
+# Banco de dados local do app
+*.db
+*.sqlite3
+
+# Ambientes virtuais
 venv/
 env/
 .env
 
-#Saída do programa 
-
+# Saída do programa 
 output/
 
-#Logs e arquivos temporários
-
+# Logs e arquivos temporários
 *.log
 .vscode/
 .idea/
 
-#Arquivos de sistema
-
+# Arquivos de sistema
 .DS_Store
 Thumbs.db
